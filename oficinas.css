@@ -75,7 +75,7 @@ h1, h2, h3 {
 }
 
 .rodape {
-    margin-top: 200px;
+    margin-top: 120px;
     background-color: var(--tinta);
     color: var(--concreto);
     padding-block: 56px;
@@ -90,6 +90,8 @@ h1, h2, h3 {
 
 .rodape-coluna {
     flex: 1;
+    min-width: 0;
+
 }
 
 @media (max-width: 800px) {
@@ -110,9 +112,6 @@ h1, h2, h3 {
     }
 }
 
-.rodape-coluna {
-    min-width: 150px;
-}
 
 .rodape h4 {
     font-family: var(--fonte-cartaz);
